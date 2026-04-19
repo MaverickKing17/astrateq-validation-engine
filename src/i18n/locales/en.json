@@ -1,0 +1,36 @@
+{
+  "nav": {
+    "engineering": "Engineering",
+    "safety": "Safety",
+    "timeline": "Timeline",
+    "founder": "Founder Access",
+    "support": "Support",
+    "reserve": "RESERVE MY SPOT"
+  },
+  "hero": {
+    "headline": "Give Your Parents a Silent Guardian on the Road.",
+    "subheadline": "You can’t always be in the passenger seat. With ASTRA-AI, you’re always in the loop.",
+    "cta": "RESERVE MY FAMILY'S SPOT",
+    "howItWorks": "How it Works",
+    "refundable": "$25 fully refundable",
+    "noSubscription": "No monthly subscription",
+    "winterReady": "Designed for Canadian Winters"
+  },
+  "scarcity": {
+    "title": "Founder Member Batch 01 Tracker",
+    "status": "FOUNDER BATCH TRACKER",
+    "breathing": "Slowly breathing",
+    "remaining": "{{count}} of 250 founding spots remaining."
+  },
+  "privacy": {
+    "title": "DATA PRIVACY GUARANTEE",
+    "badge": "Privacy-First, Canadian-Owned",
+    "content": "100% End-to-End Encryption & Canadian Data Residency.",
+    "subtext": "Built on Canadian Soil. We respect your family's privacy as much as their safety."
+  },
+  "pricing": {
+    "title": "The $25 Refundable Deposit",
+    "subtitle": "Full price: $329 CAD – Balance due at shipment",
+    "note": "Your deposit is 100% refundable at any time. No questions asked."
+  }
+}

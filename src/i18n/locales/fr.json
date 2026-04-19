@@ -1,0 +1,36 @@
+{
+  "nav": {
+    "engineering": "Ingénierie",
+    "safety": "Sécurité",
+    "timeline": "Calendrier",
+    "founder": "Accès Fondateur",
+    "support": "Support",
+    "reserve": "RÉSERVER MA PLACE"
+  },
+  "hero": {
+    "headline": "Offrez à vos parents un gardien silencieux sur la route.",
+    "subheadline": "Vous ne pouvez pas toujours être sur le siège passager. Avec ASTRA-AI, vous êtes toujours au courant.",
+    "cta": "RÉSERVER LA PLACE DE MA FAMILLE",
+    "howItWorks": "Comment ça marche",
+    "refundable": "25 $ entièrement remboursables",
+    "noSubscription": "Sans abonnement mensuel",
+    "winterReady": "Conçu pour les hivers canadiens"
+  },
+  "scarcity": {
+    "title": "Suivi du lot 01 des membres fondateurs",
+    "status": "SUIVI DU LOT FONDATEUR",
+    "breathing": "Respiration lente",
+    "remaining": "{{count}} des 250 places fondatrices restantes."
+  },
+  "privacy": {
+    "title": "GARANTIE DE CONFIDENTIALITÉ DES DONNÉES",
+    "badge": "Priorité à la vie privée, propriété canadienne",
+    "content": "Chiffrement de bout en bout à 100 % et résidence des données au Canada.",
+    "subtext": "Conçu en terre canadienne. Nous respectons la vie privée de votre famille autant que sa sécurité."
+  },
+  "pricing": {
+    "title": "Le dépôt de 25 $ remboursable",
+    "subtitle": "Prix total : 329 $ CAD – Solde dû à l'expédition",
+    "note": "Votre dépôt est remboursable à 100 % à tout moment. Aucune question posée."
+  }
+}
